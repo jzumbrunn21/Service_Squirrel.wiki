@@ -18,13 +18,17 @@ User Stories
 ***
 
 
-* Services
+#  Services
    * As ANY user, can see all of the services and service detail pages including service reviews.
    * Only the logged-in user will be able to create a service, book a service, review a service and track bookings.
-* Bookings
+#  Bookings
    * Only a logged-in user may book a service
    * Bookings form will take in a start time and date
    * On submission, the booking form will redirect to the 'My Tasks' page.
-* My Tasks page
+#  My Tasks page
    * This page will display the current service bookings and the previously booked services. 
-   * A user can update their 
+   * A user can update their booking times and completely delete their booking from this page.
+# Reviews
+   * A logged-in user may post a review on a service. An unlogged-in user MAY NOT POST A REVIEW.
+   * Any user will see the review on the service detail page
+   * A user can delete their review and their review only.

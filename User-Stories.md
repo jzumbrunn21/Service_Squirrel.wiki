@@ -1,34 +1,34 @@
-User Stories
+# User Stories
 
-# Sign-up
+##  Sign-up
    * As unauthorized and unregistered user, I want to be able to see the signup button on the landing page
    * I want to input my username, email, first name, last name, and address into the signup form
    * On successful profile creation, I should be directed to the landing page where I can use the site to its 
      full extent.
    * Any sign-up errors are displayed before sign-up submission
-# Log-in  
+##  Log-in  
    * As a user that is not logged in, I want to be able to see the login button on the landing page
    * Logging in will give me full access to the site.
-# Demo-User
+##  Demo-User
    * A demo user button will be available near the sign-up and log-in buttons
    * A demo user can use the site to it's full extent without a proper profile
-# Log Out
+##  Log Out
    * Any user can log out of their profile or demo profile with a simple log out button in the header
 
 ***
 
 
-#  Services
+##   Services
    * Any user can see all of the services and service detail pages including service reviews.
    * Only the logged-in user will be able to create their service, update their service, delete their service, book a service, review a service and track bookings.
-#  Bookings
+##   Bookings
    * Only a logged-in user may book a service
    * Bookings form will take in a start time and date
    * On submission, the booking form will redirect to the 'My Tasks' page.
-#  My Tasks page
+##   My Tasks page
    * This page will display the current service bookings and the previously booked services. 
    * A user can update their booking times and completely delete their booking from this page.
-# Reviews
+##  Reviews
    * A logged-in user may post a review on a service. An unlogged-in user MAY NOT POST A REVIEW.
    * Any user will see the review on the service detail page
    * A user can delete their review and their review only.

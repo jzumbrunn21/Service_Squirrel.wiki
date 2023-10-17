@@ -15,3 +15,16 @@ User Stories
 # Log Out
    * Any user can log out of their profile or demo profile with a simple log out button in the header
 
+***
+
+
+* Services
+   * As ANY user, can see all of the services and service detail pages including service reviews.
+   * Only the logged-in user will be able to create a service, book a service, review a service and track bookings.
+* Bookings
+   * Only a logged-in user may book a service
+   * Bookings form will take in a start time and date
+   * On submission, the booking form will redirect to the 'My Tasks' page.
+* My Tasks page
+   * This page will display the current service bookings and the previously booked services. 
+   * A user can update their 

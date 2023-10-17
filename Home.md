@@ -1,1 +1,1 @@
-Welcome to the Service_Squirrel wiki!
+Welcome to the wiki!

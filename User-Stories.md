@@ -27,8 +27,10 @@
    * On submission, the booking form will redirect to the 'My Tasks' page.
 ##   My Tasks page
    * This page will display the current service bookings and the previously booked services. 
-   * A user can update their booking times and completely delete their booking from this page.
+   * A user can update their booking times and delete their booking from this page.
 ##  Reviews
    * A logged-in user may post a review on a service. An unlogged-in user MAY NOT POST A REVIEW.
    * Any user will see the review on the service detail page
    * A user can delete their review and their review only.
+   * A user cannot post more than one review on a particular service
+   * A user cannot post a review for a service that they already own.

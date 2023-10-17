@@ -19,8 +19,8 @@ User Stories
 
 
 #  Services
-   * As ANY user, can see all of the services and service detail pages including service reviews.
-   * Only the logged-in user will be able to create a service, book a service, review a service and track bookings.
+   * Any user can see all of the services and service detail pages including service reviews.
+   * Only the logged-in user will be able to create their service, update their service, delete their service, book a service, review a service and track bookings.
 #  Bookings
    * Only a logged-in user may book a service
    * Bookings form will take in a start time and date

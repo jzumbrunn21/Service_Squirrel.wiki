@@ -16,7 +16,7 @@ Feature List:
    * Users should be able to delete their review from a service.
 4. Billing
    * Users should be able to view all current and prior purchases.
-   * Users should be able to complete the purchase for a booking?
+   * Users should be able to complete the purchase for a booking.
 
 BONUS FEATURES
 1. Search Bar

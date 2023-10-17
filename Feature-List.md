@@ -13,7 +13,6 @@ Feature List:
 3. Reviews
    * Users should be able to view all reviews on a service.
    * Users should be able to add a review to a service.
-   * Users should be able to update their review on a service.
    * Users should be able to delete their review from a service.
 4. Billing
    * Users should be able to view all current and prior purchases.

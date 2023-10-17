@@ -1,4 +1,4 @@
-Service Squirrel Feature List:
+Feature List:
 
 1. Services
    * Users should be able to view all services.

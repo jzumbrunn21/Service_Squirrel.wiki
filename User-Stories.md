@@ -20,12 +20,16 @@
 
 ##   Services
    * Any user can see all of the services and service detail pages including service reviews.
+   * The all services page will display the image and information in containers. These containers will be 3 columns across on the webpage.
+   * The service detail page will display the image uploaded by the service provider. It will also display the service details and reviews from other users.
    * Only the logged-in user will be able to create their service, update their service, delete their service, book a service, review a service and track bookings.
+   * Creating and updating a service will take the user to a form page that will take in their job title, provider name, description and price of the service.
+   * Once a service is created, the user will be directed to the my services page where they can view the services that they have posted. 
 ##   Bookings
    * Only a logged-in user may book a service
    * Bookings form will take in a start time and date
    * On submission, the booking form will redirect to the 'My Tasks' page.
-##   My Tasks page
+##   My Booked Tasks page
    * This page will display the current service bookings and the previously booked services. 
    * A user can update their booking times and delete their booking from this page.
 ##  Reviews

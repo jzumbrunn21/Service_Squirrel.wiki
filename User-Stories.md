@@ -28,10 +28,13 @@
 ##   Bookings
    * Only a logged-in user may book a service
    * Bookings form will take in a start time and date
+   * The clicking the booking button on service detail will open a modal to schedule the booking, then finalize billing.
    * On submission, the booking form will redirect to the 'My Tasks' page.
 ##   My Booked Tasks page
    * This page will display the current service bookings and the previously booked services. 
    * A user can update their booking times and delete their booking from this page.
+   * Deleting a booking will prompt a delete-confirmation-modal
+   * Updating a booking will prompt the same booking modal as on creation, but with the current data already populated. 
 ##  Reviews
    * A logged-in user may post a review on a service. An unlogged-in user MAY NOT POST A REVIEW.
    * Any user will see the review on the service detail page

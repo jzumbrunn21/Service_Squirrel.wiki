@@ -1,2 +1,4 @@
-![Service Squirrel DB (1)](https://github.com/jzumbrunn21/MOD_7_group_project/assets/126112107/b4b08e5d-8e98-4602-9e39-c6260fd57696)
+
+![Service Squirrel DB (2)](https://github.com/jzumbrunn21/Service_Squirrel/assets/126112107/b841d6ac-924f-4f53-bde2-07482a9fa845)
+
 
